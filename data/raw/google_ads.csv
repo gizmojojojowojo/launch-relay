@@ -1,0 +1,106 @@
+row_id,day,campaign,cost_micros,impressions,clicks,conversions
+g1,2026-11-02,PW | Async Launch | Search | Non-brand,208020000,647,27,3
+g2,2026-11-02,PW | Async Launch | Search | Brand,35400000,84,15,0
+g3,2026-11-03,PW | Async Launch | Search | Non-brand,199950000,516,24,2
+g4,2026-11-03,PW | Async Launch | Search | Brand,41300000,123,21,1
+g5,2026-11-04,PW | Async Launch | Search | Non-brand,219160000,691,25,1
+g6,2026-11-04,PW | Async Launch | Search | Brand,38510000,94,16,1
+g7,2026-11-05,PW | Async Launch | Search | Non-brand,191900000,474,22,2
+g8,2026-11-05,PW | Async Launch | Search | Brand,40570000,116,19,3
+g9,2026-11-06,PW | Async Launch | Search | Non-brand,190120000,634,27,0
+g10,2026-11-06,PW | Async Launch | Search | Brand,36120000,102,18,1
+g11,2026-11-07,PW | Async Launch | Search | Non-brand,115010000,467,17,0
+g12,2026-11-07,PW | Async Launch | Search | Brand,21650000,79,11,0
+g13,2026-11-08,PW | Async Launch | Search | Non-brand,118040000,327,14,2
+g14,2026-11-08,PW | Async Launch | Search | Brand,21870000,85,12,2
+g15,2026-11-09,PW | Async Launch | Search | Non-brand,199090000,556,26,1
+g16,2026-11-09,PW | Async Launch | Search | Brand,39410000,120,19,3
+g17,2026-11-10,PW | Async Launch | Search | Non-brand,196060000,699,30,2
+g18,2026-11-10,PW | Async Launch | Search | Brand,36790000,103,17,1
+g19,2026-11-11,PW | Async Launch | Search | Non-brand,210620000,663,24,0
+g20,2026-11-11,PW | Async Launch | Search | Brand,35670000,133,20,1
+g21,2026-11-12,PW | Async Launch | Search | Non-brand,207730000,640,28,3
+g22,2026-11-12,PW | Async Launch | Search | Brand,35210000,100,15,0
+g23,2026-11-13,PW | Async Launch | Search | Non-brand,201760000,606,26,0
+g24,2026-11-13,PW | Async Launch | Search | Brand,39380000,111,16,2
+g25,2026-11-14,PW | Async Launch | Search | Non-brand,117160000,333,15,1
+g26,2026-11-14,PW | Async Launch | Search | Brand,22520000,72,10,0
+g27,2026-11-15,PW | Async Launch | Search | Non-brand,113060000,341,14,2
+g28,2026-11-15,PW | Async Launch | Search | Brand,22660000,61,10,0
+g29,2026-11-16,PW | Async Launch | Search | Non-brand,210900000,590,24,0
+g30,2026-11-16,PW | Async Launch | Search | Brand,39420000,134,20,0
+g31,2026-11-17,PW | Async Launch | Search | Non-brand,225170000,855,33,2
+g32,2026-11-17,PW | Async Launch | Search | Brand,35570000,134,19,0
+g33,2026-11-18,PW | Async Launch | Search | Non-brand,203410000,512,23,2
+g34,2026-11-18,PW | Async Launch | Search | Brand,34630000,108,15,1
+g35,2026-11-19,PW | Async Launch | Search | Non-brand,197420000,629,26,0
+g36,2026-11-19,PW | Async Launch | Search | Brand,38090000,133,19,2
+g37,2026-11-20,PW | Async Launch | Search | Non-brand,205550000,669,30,1
+g38,2026-11-20,PW | Async Launch | Search | Brand,38830000,111,19,3
+g39,2026-11-21,PW | Async Launch | Search | Non-brand,112230000,328,14,1
+g40,2026-11-21,PW | Async Launch | Search | Brand,21540000,62,10,0
+g41,2026-11-22,PW | Async Launch | Search | Non-brand,115090000,461,17,2
+g42,2026-11-22,PW | Async Launch | Search | Brand,19310000,62,9,0
+g43,2026-11-23,PW | Async Launch | Search | Non-brand,210560000,767,30,1
+g44,2026-11-23,PW | Async Launch | Search | Brand,36860000,110,20,0
+g45,2026-11-23,PW_AsyncLaunch_Retarget_v2,39220000,1970,12,0
+g46,2026-11-24,PW | Async Launch | Search | Non-brand,195630000,681,24,0
+g47,2026-11-24,PW | Async Launch | Search | Brand,41520000,119,21,1
+g48,2026-11-24,PW_AsyncLaunch_Retarget_v2,41490000,2117,13,0
+g49,2026-11-25,PW | Async Launch | Search | Non-brand,213700000,678,26,5
+g50,2026-11-25,PW | Async Launch | Search | Brand,35930000,101,15,2
+g51,2026-11-25,PW_AsyncLaunch_Retarget_v2,40610000,1965,13,0
+g52,2026-11-26,PW | Async Launch | Search | Non-brand,219200000,658,31,1
+g53,2026-11-26,PW | Async Launch | Search | Brand,39660000,136,22,1
+g54,2026-11-26,PW_AsyncLaunch_Retarget_v2,40320000,2171,13,0
+g55,2026-11-27,PW | Async Launch | Search | Non-brand,192000000,545,22,1
+g56,2026-11-27,PW | Async Launch | Search | Brand,38220000,87,16,0
+g57,2026-11-27,PW_AsyncLaunch_Retarget_v2,40800000,2066,12,1
+g58,2026-11-28,PW | Async Launch | Search | Non-brand,110860000,286,13,1
+g59,2026-11-28,PW | Async Launch | Search | Brand,20820000,55,9,0
+g60,2026-11-28,PW_AsyncLaunch_Retarget_v2,25730000,1058,7,0
+g61,2026-11-29,PW | Async Launch | Search | Non-brand,123520000,407,15,2
+g62,2026-11-29,PW | Async Launch | Search | Brand,21980000,78,11,2
+g63,2026-11-29,PW_AsyncLaunch_Retarget_v2,25480000,1347,7,1
+g64,2026-11-30,PW | Async Launch | Search | Non-brand,206940000,539,25,1
+g65,2026-11-30,PW | Async Launch | Search | Brand,39510000,150,21,2
+g66,2026-11-30,PW_AsyncLaunch_Retarget_v2,39680000,2493,13,0
+g67,2026-12-01,PW | Async Launch | Search | Non-brand,204350000,585,26,1
+g68,2026-12-01,PW | Async Launch | Search | Brand,35760000,126,19,2
+g69,2026-12-01,PW_AsyncLaunch_Retarget_v2,39300000,1828,11,0
+g70,2026-12-02,PW | Async Launch | Search | Non-brand,212290000,612,28,0
+g71,2026-12-02,PW | Async Launch | Search | Brand,36860000,95,17,0
+g72,2026-12-02,PW_AsyncLaunch_Retarget_v2,44910000,1909,12,0
+g73,2026-12-03,PW | Async Launch | Search | Non-brand,199990000,692,25,0
+g74,2026-12-03,PW | Async Launch | Search | Brand,40280000,123,22,1
+g75,2026-12-03,PW_AsyncLaunch_Retarget_v2,46340000,2299,13,0
+g76,2026-12-04,PW | Async Launch | Search | Non-brand,207040000,546,25,0
+g77,2026-12-04,PW | Async Launch | Search | Brand,36890000,104,16,1
+g78,2026-12-04,PW_AsyncLaunch_Retarget_v2,42580000,2189,12,1
+g79,2026-12-05,PW | Async Launch | Search | Non-brand,122170000,334,14,0
+g80,2026-12-05,PW | Async Launch | Search | Brand,22300000,63,11,1
+g81,2026-12-05,PW_AsyncLaunch_Retarget_v2,22240000,1009,6,0
+g82,2026-12-06,PW | Async Launch | Search | Non-brand,112650000,319,15,0
+g83,2026-12-06,PW | Async Launch | Search | Brand,21910000,68,10,1
+g84,2026-12-06,PW_AsyncLaunch_Retarget_v2,21960000,1026,6,0
+g85,2026-12-07,PW | Async Launch | Search | Non-brand,218310000,681,30,2
+g86,2026-12-07,PW | Async Launch | Search | Brand,35450000,132,19,1
+g87,2026-12-07,PW_AsyncLaunch_Retarget_v2,46160000,2425,14,1
+g88,2026-12-08,PW | Async Launch | Search | Non-brand,227070000,714,28,1
+g89,2026-12-08,PW | Async Launch | Search | Brand,35730000,126,20,0
+g90,2026-12-08,PW_AsyncLaunch_Retarget_v2,43710000,2689,14,1
+g91,2026-12-09,PW | Async Launch | Search | Non-brand,215000000,625,29,3
+g92,2026-12-09,PW | Async Launch | Search | Brand,37500000,126,19,1
+g93,2026-12-09,PW_AsyncLaunch_Retarget_v2,41130000,2161,13,0
+g94,2026-12-10,PW | Async Launch | Search | Non-brand,192040000,586,27,1
+g95,2026-12-10,PW | Async Launch | Search | Brand,35020000,99,18,2
+g96,2026-12-10,PW_AsyncLaunch_Retarget_v2,40160000,1664,10,0
+g97,2026-12-11,PW | Async Launch | Search | Non-brand,215070000,662,25,2
+g98,2026-12-11,PW | Async Launch | Search | Brand,36900000,114,16,3
+g99,2026-12-11,PW_AsyncLaunch_Retarget_v2,40620000,1936,13,0
+g100,2026-12-12,PW | Async Launch | Search | Non-brand,123230000,392,15,1
+g101,2026-12-12,PW | Async Launch | Search | Brand,20750000,50,9,0
+g102,2026-12-12,PW_AsyncLaunch_Retarget_v2,22190000,1118,7,0
+g103,2026-12-13,PW | Async Launch | Search | Non-brand,109020000,286,13,2
+g104,2026-12-13,PW | Async Launch | Search | Brand,22570000,49,9,1
+g105,2026-12-13,PW_AsyncLaunch_Retarget_v2,22380000,1215,8,0

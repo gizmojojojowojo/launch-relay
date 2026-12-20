@@ -1,0 +1,242 @@
+[
+ {
+  "id": "L01",
+  "intent": "buying",
+  "use_case": "async_interviews",
+  "timeline": "now",
+  "volume": 60,
+  "route": "sales_now"
+ },
+ {
+  "id": "L02",
+  "intent": "evaluating",
+  "use_case": "async_interviews",
+  "timeline": "quarter",
+  "volume": 15,
+  "route": "sales_now"
+ },
+ {
+  "id": "L03",
+  "intent": "learning",
+  "use_case": "other",
+  "timeline": "unknown",
+  "volume": null,
+  "route": "nurture"
+ },
+ {
+  "id": "L04",
+  "intent": "buying",
+  "use_case": "live_interviews",
+  "timeline": "now",
+  "volume": 5,
+  "route": "self_serve"
+ },
+ {
+  "id": "L05",
+  "intent": "buying",
+  "use_case": "live_interviews",
+  "timeline": "quarter",
+  "volume": 200,
+  "route": "sales_now"
+ },
+ {
+  "id": "L06",
+  "intent": "vendor",
+  "use_case": "not_a_buyer",
+  "timeline": "unknown",
+  "volume": null,
+  "route": "not_a_lead"
+ },
+ {
+  "id": "L07",
+  "intent": "student",
+  "use_case": "recruiting",
+  "timeline": "unknown",
+  "volume": 24,
+  "route": "not_a_lead"
+ },
+ {
+  "id": "L08",
+  "intent": "evaluating",
+  "use_case": "async_interviews",
+  "timeline": "later",
+  "volume": null,
+  "route": "nurture"
+ },
+ {
+  "id": "L09",
+  "intent": "buying",
+  "use_case": "async_interviews",
+  "timeline": "now",
+  "volume": 25,
+  "route": "sales_now"
+ },
+ {
+  "id": "L10",
+  "intent": "support",
+  "use_case": "not_a_buyer",
+  "timeline": "now",
+  "volume": null,
+  "route": "support"
+ },
+ {
+  "id": "L11",
+  "intent": "evaluating",
+  "use_case": "async_interviews",
+  "timeline": "quarter",
+  "volume": 12,
+  "route": "sales_now"
+ },
+ {
+  "id": "L12",
+  "intent": "spam",
+  "use_case": "not_a_buyer",
+  "timeline": "unknown",
+  "volume": null,
+  "route": "not_a_lead"
+ },
+ {
+  "id": "L13",
+  "intent": "evaluating",
+  "use_case": "async_interviews",
+  "timeline": "quarter",
+  "volume": 30,
+  "route": "sales_now"
+ },
+ {
+  "id": "L14",
+  "intent": "evaluating",
+  "use_case": "other",
+  "timeline": "unknown",
+  "volume": null,
+  "route": "self_serve"
+ },
+ {
+  "id": "L15",
+  "intent": "buying",
+  "use_case": "async_interviews",
+  "timeline": "now",
+  "volume": 10,
+  "route": "sales_now"
+ },
+ {
+  "id": "L16",
+  "intent": "job_seeker",
+  "use_case": "not_a_buyer",
+  "timeline": "unknown",
+  "volume": null,
+  "route": "not_a_lead"
+ },
+ {
+  "id": "L17",
+  "intent": "learning",
+  "use_case": "other",
+  "timeline": "later",
+  "volume": null,
+  "route": "nurture"
+ },
+ {
+  "id": "L18",
+  "intent": "buying",
+  "use_case": "async_interviews",
+  "timeline": "now",
+  "volume": 8,
+  "route": "self_serve"
+ },
+ {
+  "id": "L19",
+  "intent": "buying",
+  "use_case": "async_interviews",
+  "timeline": "now",
+  "volume": 40,
+  "route": "sales_now"
+ },
+ {
+  "id": "L20",
+  "intent": "learning",
+  "use_case": "other",
+  "timeline": "unknown",
+  "volume": null,
+  "route": "nurture"
+ },
+ {
+  "id": "L21",
+  "intent": "buying",
+  "use_case": "async_interviews",
+  "timeline": "now",
+  "volume": 35,
+  "route": "sales_now"
+ },
+ {
+  "id": "L22",
+  "intent": "evaluating",
+  "use_case": "not_a_buyer",
+  "timeline": "unknown",
+  "volume": null,
+  "route": "not_a_lead"
+ },
+ {
+  "id": "L23",
+  "intent": "buying",
+  "use_case": "async_interviews",
+  "timeline": "now",
+  "volume": null,
+  "route": "sales_now"
+ },
+ {
+  "id": "L24",
+  "intent": "student",
+  "use_case": "not_a_buyer",
+  "timeline": "unknown",
+  "volume": null,
+  "route": "not_a_lead"
+ },
+ {
+  "id": "L25",
+  "intent": "learning",
+  "use_case": "other",
+  "timeline": "unknown",
+  "volume": null,
+  "route": "nurture"
+ },
+ {
+  "id": "L26",
+  "intent": "buying",
+  "use_case": "async_interviews",
+  "timeline": "now",
+  "volume": 80,
+  "route": "sales_now"
+ },
+ {
+  "id": "L27",
+  "intent": "evaluating",
+  "use_case": "other",
+  "timeline": "now",
+  "volume": null,
+  "route": "sales_now"
+ },
+ {
+  "id": "L28",
+  "intent": "vendor",
+  "use_case": "not_a_buyer",
+  "timeline": "unknown",
+  "volume": null,
+  "route": "not_a_lead"
+ },
+ {
+  "id": "L29",
+  "intent": "evaluating",
+  "use_case": "async_interviews",
+  "timeline": "quarter",
+  "volume": null,
+  "route": "nurture"
+ },
+ {
+  "id": "L30",
+  "intent": "learning",
+  "use_case": "other",
+  "timeline": "unknown",
+  "volume": null,
+  "route": "nurture"
+ }
+]

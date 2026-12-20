@@ -1,0 +1,17 @@
+raw_name,campaign_key
+PW | Async Launch | Search | Non-brand,async_search_nb
+PW | Async Launch | Search | Brand,async_search_brand
+async-launch_li_researchers,async_li_researchers
+async-launch_li_marketers,async_li_marketers
+Async Launch: customers,async_email_launch
+Async Launch: open prospects,async_email_launch
+Async nurture 1,async_nurture
+Async nurture 2,async_nurture
+Async nurture 3,async_nurture
+Webinar invite,async_webinar
+Webinar: Async interviews in practice,async_webinar
+webinar-async,async_webinar
+Research leaders roundtable,async_roundtable
+/async,async_organic
+/blog/async-vs-live-interviews,async_organic
+/templates/interview-guide,async_organic

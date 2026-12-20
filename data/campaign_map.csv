@@ -1,0 +1,10 @@
+campaign_key,label,channel,owner
+async_search_nb,Search: non-brand,paid,Paid
+async_search_brand,Search: brand,paid,Paid
+async_li_researchers,LinkedIn: researchers,paid,Paid
+async_li_marketers,LinkedIn: marketers,paid,Paid
+async_email_launch,Email: launch sends,email,Lifecycle
+async_nurture,Email: nurture,email,Lifecycle
+async_webinar,Webinar,event,Events
+async_roundtable,Leaders roundtable,event,Events
+async_organic,Organic: launch pages,organic,Content

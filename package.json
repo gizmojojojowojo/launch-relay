@@ -1,0 +1,24 @@
+{
+  "name": "launch-relay",
+  "version": "0.1.0",
+  "description": "Campaign workflows that marketers run from Claude, with a person approving every change.",
+  "scripts": {
+    "start": "node --no-warnings src/node.mjs",
+    "mcp": "node --no-warnings src/stdio.mjs",
+    "test": "node --no-warnings --test test/*.test.mjs",
+    "seed": "node scripts/make_data.mjs && node scripts/build_seed.mjs",
+    "eval": "node --no-warnings evals/run.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  }
+}

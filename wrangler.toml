@@ -1,0 +1,11 @@
+name = "launch-relay"
+main = "src/worker.mjs"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "launch-relay"
+database_id = "replace-with-your-id"   # printed by: npx wrangler d1 create launch-relay
+
+# Secrets: TEAM_TOKEN, REVIEW_KEY, and HUBSPOT_TOKEN if you want scores and drafts in HubSpot

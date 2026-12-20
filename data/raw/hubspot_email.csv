@@ -1,0 +1,7 @@
+row_id,email_name,send_time,sent,delivered,opens,clicks
+e1,Async Launch: customers,2026-11-03T15:00:00Z,4120,4066,1911,208
+e2,Async Launch: open prospects,2026-11-04T16:00:00Z,6890,6702,2480,241
+e3,Async nurture 1,2026-11-12T16:00:00Z,1310,1290,561,74
+e4,Async nurture 2,2026-11-19T16:00:00Z,1288,1271,520,58
+e5,Async nurture 3,2026-12-01T16:00:00Z,1262,1249,489,63
+e6,Webinar invite,2026-11-10T16:00:00Z,6702,6588,2437,312

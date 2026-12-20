@@ -1,0 +1,15 @@
+{
+  "product": "Panelwick Async",
+  "summary": "Participants record answers to interview questions on their own time. Researchers review, tag and share clips.",
+  "audience": ["Research leads at companies with 200 to 5,000 employees", "Marketers who collect customer stories"],
+  "problem": "Scheduling live interviews takes longer than running them, and no-shows waste researcher time.",
+  "proof": [
+    { "id": "P1", "fact": "In the beta, 31 teams collected 1,120 async interviews." },
+    { "id": "P2", "fact": "Median time from invite to finished answer in the beta was 2 days." },
+    { "id": "P3", "fact": "Transcripts are ready when the participant finishes." }
+  ],
+  "not_ready": ["HIPAA eligibility", "Phone support"],
+  "goal": "60 sales-qualified leads in the first six weeks",
+  "launch_date": "2026-11-02",
+  "paid_budget_per_day": 820
+}

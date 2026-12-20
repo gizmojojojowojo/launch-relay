@@ -1,0 +1,15 @@
+{
+  "about": "Edit the points here. No code change needed. Fit and intent each top out at 50.",
+  "fit": {
+    "role": { "research": 20, "product": 16, "marketing": 12, "people": 10, "executive": 14, "other": 5, "unknown": 0 },
+    "employees": [[2000, 13], [200, 15], [50, 10], [10, 5], [0, 2]],
+    "use_case": { "async_interviews": 15, "live_interviews": 12, "recruiting": 8, "other": 3, "not_a_buyer": 0 }
+  },
+  "intent": {
+    "intent": { "buying": 25, "evaluating": 15, "learning": 4 },
+    "timeline": { "now": 15, "quarter": 11, "later": 3, "unknown": 0 },
+    "volume": [[50, 10], [20, 8], [10, 6], [1, 3]]
+  },
+  "sales_now_at": 60,
+  "self_serve_below_employees": 50
+}

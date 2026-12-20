@@ -1,0 +1,350 @@
+{
+ "id": "relayLeadIntake1",
+ "name": "Launch Relay: lead intake",
+ "nodes": [
+  {
+   "id": "note-40-240",
+   "name": "Note -40 -240",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -40,
+    -240
+   ],
+   "parameters": {
+    "content": "## Lead intake\nA form posts here. Claude reads the message and quotes its evidence. The points come from config/scoring.json, not from the model.",
+    "width": 380,
+    "height": 190
+   }
+  },
+  {
+   "id": "form-submitted",
+   "name": "Form submitted",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "relay-lead",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "webhookId": "relay-lead"
+  },
+  {
+   "id": "settings",
+   "name": "Settings",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    220,
+    0
+   ],
+   "parameters": {
+    "mode": "manual",
+    "assignments": {
+     "assignments": [
+      {
+       "id": "relay_url",
+       "name": "relay_url",
+       "value": "http://localhost:8787",
+       "type": "string"
+      },
+      {
+       "id": "claude_url",
+       "name": "claude_url",
+       "value": "https://api.anthropic.com",
+       "type": "string"
+      },
+      {
+       "id": "model",
+       "name": "model",
+       "value": "claude-haiku-5-5",
+       "type": "string"
+      }
+     ]
+    },
+    "includeOtherFields": true,
+    "options": {}
+   }
+  },
+  {
+   "id": "save-lead",
+   "name": "Save lead",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    440,
+    0
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "={{ $json.relay_url }}/api/leads",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.body) }}",
+    "options": {}
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "relayTeam",
+     "name": "Launch Relay team token"
+    }
+   },
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 2000
+  },
+  {
+   "id": "claude-reads-it",
+   "name": "Claude reads it",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    660,
+    0
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "={{ $('Settings').item.json.claude_url }}/v1/messages",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "anthropic-version",
+       "value": "2023-06-01"
+      }
+     ]
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ model: $('Settings').item.json.model, max_tokens: 500, system: $json.rubric, tools: [$json.tool], tool_choice: { type: 'tool', name: 'record' }, messages: [{ role: 'user', content: 'Job title: ' + ($('Settings').item.json.body.title || 'not given') + '\\nMessage:\\n' + $('Settings').item.json.body.message }] }) }}",
+    "options": {}
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "relayClaude",
+     "name": "Anthropic API key"
+    }
+   },
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 2000
+  },
+  {
+   "id": "score-and-save",
+   "name": "Score and save",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    880,
+    0
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "={{ $('Settings').item.json.relay_url }}/api/leads/{{ $('Save lead').item.json.id }}/signals",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.content.find(c => c.type === 'tool_use').input) }}",
+    "options": {}
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "relayTeam",
+     "name": "Launch Relay team token"
+    }
+   },
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 2000
+  },
+  {
+   "id": "sales-now-",
+   "name": "Sales now?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1100,
+    0
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "combinator": "and",
+     "conditions": [
+      {
+       "id": "c1",
+       "leftValue": "={{ $json.route === 'sales_now' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ]
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "alert-for-sales",
+   "name": "Alert for sales",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    1320,
+    -100
+   ],
+   "parameters": {
+    "mode": "manual",
+    "assignments": {
+     "assignments": [
+      {
+       "id": "alert",
+       "name": "alert",
+       "type": "string",
+       "value": "={{ $json.name }} at {{ $json.company }} scored {{ $json.total }}.\n{{ $json.reasons.join('\\n') }}"
+      }
+     ]
+    },
+    "includeOtherFields": true,
+    "options": {}
+   }
+  },
+  {
+   "id": "note-1300-320",
+   "name": "Note 1300 -320",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1300,
+    -320
+   ],
+   "parameters": {
+    "content": "Put a Slack or email node after \"Alert for sales\". It is left out so importing this file can never message anyone.",
+    "width": 320,
+    "height": 150
+   }
+  },
+  {
+   "id": "reply-to-form",
+   "name": "Reply to form",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    1540,
+    0
+   ],
+   "parameters": {
+    "respondWith": "json",
+    "responseBody": "={{ JSON.stringify({ id: $json.id, route: $json.route, total: $json.total, alert: $json.alert }) }}",
+    "options": {}
+   }
+  }
+ ],
+ "connections": {
+  "Form submitted": {
+   "main": [
+    [
+     {
+      "node": "Settings",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Settings": {
+   "main": [
+    [
+     {
+      "node": "Save lead",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Save lead": {
+   "main": [
+    [
+     {
+      "node": "Claude reads it",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claude reads it": {
+   "main": [
+    [
+     {
+      "node": "Score and save",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Score and save": {
+   "main": [
+    [
+     {
+      "node": "Sales now?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Sales now?": {
+   "main": [
+    [
+     {
+      "node": "Alert for sales",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Reply to form",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Alert for sales": {
+   "main": [
+    [
+     {
+      "node": "Reply to form",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "active": false,
+ "settings": {
+  "executionOrder": "v1"
+ }
+}

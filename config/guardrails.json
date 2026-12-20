@@ -1,0 +1,10 @@
+{
+  "about": "Limits on what the agent may propose. A person still approves everything that passes.",
+  "max_budget_shift_share": 0.2,
+  "min_days_of_data": 14,
+  "min_spend_to_judge": 1500,
+  "min_active_creatives": 2,
+  "creative": { "headline_max": 70, "body_max": 150 },
+  "email": { "subject_max": 60, "preview_max": 110 },
+  "blocked_phrases": ["guaranteed", "best in class", "#1", "risk-free"]
+}

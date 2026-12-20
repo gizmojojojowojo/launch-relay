@@ -1,0 +1,396 @@
+{
+ "id": "relayWeeklyRead1",
+ "name": "Launch Relay: weekly readout",
+ "nodes": [
+  {
+   "id": "note-40-240",
+   "name": "Note -40 -240",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -40,
+    -240
+   ],
+   "parameters": {
+    "content": "## Weekly readout\nEvery Monday at 8. A draft whose numbers are not in the report goes to a person instead of the channel.",
+    "width": 380,
+    "height": 190
+   }
+  },
+  {
+   "id": "monday-8am",
+   "name": "Monday 8am",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "weeks",
+       "triggerAtDay": [
+        1
+       ],
+       "triggerAtHour": 8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "run-by-hand",
+   "name": "Run by hand",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    180
+   ],
+   "parameters": {}
+  },
+  {
+   "id": "settings",
+   "name": "Settings",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    220,
+    0
+   ],
+   "parameters": {
+    "mode": "manual",
+    "assignments": {
+     "assignments": [
+      {
+       "id": "relay_url",
+       "name": "relay_url",
+       "value": "http://localhost:8787",
+       "type": "string"
+      },
+      {
+       "id": "claude_url",
+       "name": "claude_url",
+       "value": "https://api.anthropic.com",
+       "type": "string"
+      },
+      {
+       "id": "model",
+       "name": "model",
+       "value": "claude-haiku-5-5",
+       "type": "string"
+      }
+     ]
+    },
+    "includeOtherFields": true,
+    "options": {}
+   }
+  },
+  {
+   "id": "get-report",
+   "name": "Get report",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    440,
+    0
+   ],
+   "parameters": {
+    "method": "GET",
+    "url": "={{ $json.relay_url }}/api/report?group_by=campaign",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "options": {}
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "relayTeam",
+     "name": "Launch Relay team token"
+    }
+   },
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 2000
+  },
+  {
+   "id": "claude-drafts-it",
+   "name": "Claude drafts it",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    660,
+    0
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "={{ $('Settings').item.json.claude_url }}/v1/messages",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "anthropic-version",
+       "value": "2023-06-01"
+      }
+     ]
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ model: $('Settings').item.json.model, max_tokens: 700, system: \"Write a weekly readout for a marketing lead, under 160 words. Say what is working, what is not, and one decision to make. Judge campaigns on sales-qualified leads, not on what ad platforms claim. Mention data problems that affect the numbers. Use only figures in the report, with no percentages and no math of your own.\", messages: [{ role: 'user', content: JSON.stringify($json) }] }) }}",
+    "options": {}
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "relayClaude",
+     "name": "Anthropic API key"
+    }
+   },
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 2000
+  },
+  {
+   "id": "check-the-numbers",
+   "name": "Check the numbers",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    880,
+    0
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "={{ $('Settings').item.json.relay_url }}/api/readout/check",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ text: $json.content.filter(c => c.type === 'text').map(c => c.text).join('\\n') }) }}",
+    "options": {}
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "relayTeam",
+     "name": "Launch Relay team token"
+    }
+   },
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 2000
+  },
+  {
+   "id": "all-in-the-report-",
+   "name": "All in the report?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1100,
+    0
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "combinator": "and",
+     "conditions": [
+      {
+       "id": "c1",
+       "leftValue": "={{ $json.ok }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ]
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "ready-to-post",
+   "name": "Ready to post",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    1320,
+    -100
+   ],
+   "parameters": {
+    "mode": "manual",
+    "assignments": {
+     "assignments": [
+      {
+       "id": "s",
+       "name": "status",
+       "type": "string",
+       "value": "ready"
+      },
+      {
+       "id": "r",
+       "name": "readout",
+       "type": "string",
+       "value": "={{ $('Claude drafts it').item.json.content.filter(c => c.type === 'text').map(c => c.text).join('\\n') }}"
+      },
+      {
+       "id": "u",
+       "name": "numbers_to_check",
+       "type": "string",
+       "value": "={{ $json.unsupported.map(u => u.number).join(', ') }}"
+      }
+     ]
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "needs-a-person",
+   "name": "Needs a person",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    1320,
+    100
+   ],
+   "parameters": {
+    "mode": "manual",
+    "assignments": {
+     "assignments": [
+      {
+       "id": "s",
+       "name": "status",
+       "type": "string",
+       "value": "needs review"
+      },
+      {
+       "id": "r",
+       "name": "readout",
+       "type": "string",
+       "value": "={{ $('Claude drafts it').item.json.content.filter(c => c.type === 'text').map(c => c.text).join('\\n') }}"
+      },
+      {
+       "id": "u",
+       "name": "numbers_to_check",
+       "type": "string",
+       "value": "={{ $json.unsupported.map(u => u.number).join(', ') }}"
+      }
+     ]
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "note-1300-260",
+   "name": "Note 1300 260",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1300,
+    260
+   ],
+   "parameters": {
+    "content": "Add your Slack or email node after each branch.",
+    "width": 320,
+    "height": 100
+   }
+  }
+ ],
+ "connections": {
+  "Monday 8am": {
+   "main": [
+    [
+     {
+      "node": "Settings",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Run by hand": {
+   "main": [
+    [
+     {
+      "node": "Settings",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Settings": {
+   "main": [
+    [
+     {
+      "node": "Get report",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get report": {
+   "main": [
+    [
+     {
+      "node": "Claude drafts it",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claude drafts it": {
+   "main": [
+    [
+     {
+      "node": "Check the numbers",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Check the numbers": {
+   "main": [
+    [
+     {
+      "node": "All in the report?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "All in the report?": {
+   "main": [
+    [
+     {
+      "node": "Ready to post",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Needs a person",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "active": false,
+ "settings": {
+  "executionOrder": "v1"
+ }
+}

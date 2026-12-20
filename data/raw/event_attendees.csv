@@ -1,0 +1,251 @@
+row_id,event_name,event_date,email,status
+v1,Webinar: Async interviews in practice,2026-11-19,iris.0@tidewater-labs.example,No show
+v2,Webinar: Async interviews in practice,2026-11-19,yara.1@brightsill.example,No show
+v3,Webinar: Async interviews in practice,2026-11-19,quinn.2@halcyon-edu.example,No show
+v4,Webinar: Async interviews in practice,2026-11-19,quinn.3@quartzline.example,No show
+v5,Webinar: Async interviews in practice,2026-11-19,jae.4@juniperbank.example,No show
+v6,Webinar: Async interviews in practice,2026-11-19,ben.5@bellacre.example,Attended
+v7,Webinar: Async interviews in practice,2026-11-19,BEN.5@BELLACRE.EXAMPLE,Attended
+v8,Webinar: Async interviews in practice,2026-11-19,hugo.6@juniperbank.example,Attended
+v9,Webinar: Async interviews in practice,2026-11-19,yara.7@bellacre.example,No show
+v10,Webinar: Async interviews in practice,2026-11-19,hugo.8@juniperbank.example,Attended
+v11,Webinar: Async interviews in practice,2026-11-19,zane.9@halcyon-edu.example,Attended
+v12,Webinar: Async interviews in practice,2026-11-19,omar.10@halcyon-edu.example,No show
+v13,Webinar: Async interviews in practice,2026-11-19,uma.11@northgrove.example,Attended
+v14,Webinar: Async interviews in practice,2026-11-19,iris.12@marlowe-health.example,No show
+v15,Webinar: Async interviews in practice,2026-11-19,vik.13@tidewater-labs.example,No show
+v16,Webinar: Async interviews in practice,2026-11-19,ana.14@quartzline.example,Attended
+v17,Webinar: Async interviews in practice,2026-11-19,priya.15@fenwick-foods.example,No show
+v18,Webinar: Async interviews in practice,2026-11-19,sam.16@halcyon-edu.example,No show
+v19,Webinar: Async interviews in practice,2026-11-19,omar.17@openfern.example,Attended
+v20,Webinar: Async interviews in practice,2026-11-19,mara.18@quartzline.example,No show
+v21,Webinar: Async interviews in practice,2026-11-19,kofi.19@tidewater-labs.example,No show
+v22,Webinar: Async interviews in practice,2026-11-19,dev.20@marlowe-health.example,No show
+v23,Webinar: Async interviews in practice,2026-11-19,sam.21@northgrove.example,Attended
+v24,Webinar: Async interviews in practice,2026-11-19,vik.22@quartzline.example,No show
+v25,Webinar: Async interviews in practice,2026-11-19,hugo.23@fenwick-foods.example,No show
+v26,Webinar: Async interviews in practice,2026-11-19,femi.24@marlowe-health.example,No show
+v27,Webinar: Async interviews in practice,2026-11-19,FEMI.24@MARLOWE-HEALTH.EXAMPLE,No show
+v28,Webinar: Async interviews in practice,2026-11-19,yara.25@tidewater-labs.example,Attended
+v29,Webinar: Async interviews in practice,2026-11-19,jae.26@halcyon-edu.example,No show
+v30,Webinar: Async interviews in practice,2026-11-19,yara.27@openfern.example,Attended
+v31,Webinar: Async interviews in practice,2026-11-19,priya.28@marlowe-health.example,Attended
+v32,Webinar: Async interviews in practice,2026-11-19,uma.29@bellacre.example,Attended
+v33,Webinar: Async interviews in practice,2026-11-19,lena.30@quartzline.example,No show
+v34,Webinar: Async interviews in practice,2026-11-19,quinn.31@halcyon-edu.example,Attended
+v35,Webinar: Async interviews in practice,2026-11-19,iris.32@fenwick-foods.example,No show
+v36,Webinar: Async interviews in practice,2026-11-19,uma.33@bellacre.example,Attended
+v37,Webinar: Async interviews in practice,2026-11-19,quinn.34@lumenpost.example,Attended
+v38,Webinar: Async interviews in practice,2026-11-19,zane.35@halcyon-edu.example,No show
+v39,Webinar: Async interviews in practice,2026-11-19,ben.36@tidewater-labs.example,No show
+v40,Webinar: Async interviews in practice,2026-11-19,omar.37@bellacre.example,Attended
+v41,Webinar: Async interviews in practice,2026-11-19,iris.38@brightsill.example,Attended
+v42,Webinar: Async interviews in practice,2026-11-19,zane.39@lumenpost.example,No show
+v43,Webinar: Async interviews in practice,2026-11-19,quinn.40@bellacre.example,Attended
+v44,Webinar: Async interviews in practice,2026-11-19,quinn.41@quartzline.example,Attended
+v45,Webinar: Async interviews in practice,2026-11-19,mara.42@juniperbank.example,No show
+v46,Webinar: Async interviews in practice,2026-11-19,nico.43@fenwick-foods.example,Attended
+v47,Webinar: Async interviews in practice,2026-11-19,NICO.43@FENWICK-FOODS.EXAMPLE,Attended
+v48,Webinar: Async interviews in practice,2026-11-19,ben.44@fenwick-foods.example,Attended
+v49,Webinar: Async interviews in practice,2026-11-19,esi.45@brightsill.example,No show
+v50,Webinar: Async interviews in practice,2026-11-19,ben.46@quartzline.example,No show
+v51,Webinar: Async interviews in practice,2026-11-19,zane.47@quartzline.example,Attended
+v52,Webinar: Async interviews in practice,2026-11-19,tess.48@openfern.example,Attended
+v53,Webinar: Async interviews in practice,2026-11-19,sam.49@juniperbank.example,No show
+v54,Webinar: Async interviews in practice,2026-11-19,hugo.50@brightsill.example,Attended
+v55,Webinar: Async interviews in practice,2026-11-19,iris.51@northgrove.example,No show
+v56,Webinar: Async interviews in practice,2026-11-19,lena.52@northgrove.example,Attended
+v57,Webinar: Async interviews in practice,2026-11-19,mara.53@openfern.example,Attended
+v58,Webinar: Async interviews in practice,2026-11-19,zane.54@quartzline.example,No show
+v59,Webinar: Async interviews in practice,2026-11-19,ana.55@marlowe-health.example,Attended
+v60,Webinar: Async interviews in practice,2026-11-19,zane.56@juniperbank.example,Attended
+v61,Webinar: Async interviews in practice,2026-11-19,priya.57@lumenpost.example,No show
+v62,Webinar: Async interviews in practice,2026-11-19,jae.58@lumenpost.example,No show
+v63,Webinar: Async interviews in practice,2026-11-19,cleo.59@fenwick-foods.example,No show
+v64,Webinar: Async interviews in practice,2026-11-19,zane.60@halcyon-edu.example,Attended
+v65,Webinar: Async interviews in practice,2026-11-19,sam.61@fenwick-foods.example,No show
+v66,Webinar: Async interviews in practice,2026-11-19,zane.62@brightsill.example,No show
+v67,Webinar: Async interviews in practice,2026-11-19,ZANE.62@BRIGHTSILL.EXAMPLE,No show
+v68,Webinar: Async interviews in practice,2026-11-19,gwen.63@halcyon-edu.example,Attended
+v69,Webinar: Async interviews in practice,2026-11-19,zane.64@lumenpost.example,Attended
+v70,Webinar: Async interviews in practice,2026-11-19,gwen.65@brightsill.example,No show
+v71,Webinar: Async interviews in practice,2026-11-19,ben.66@lumenpost.example,Attended
+v72,Webinar: Async interviews in practice,2026-11-19,ana.67@lumenpost.example,Attended
+v73,Webinar: Async interviews in practice,2026-11-19,rosa.68@tidewater-labs.example,No show
+v74,Webinar: Async interviews in practice,2026-11-19,mara.69@marlowe-health.example,No show
+v75,Webinar: Async interviews in practice,2026-11-19,zane.70@northgrove.example,Attended
+v76,Webinar: Async interviews in practice,2026-11-19,sam.71@halcyon-edu.example,Attended
+v77,Webinar: Async interviews in practice,2026-11-19,esi.72@tidewater-labs.example,No show
+v78,Webinar: Async interviews in practice,2026-11-19,rosa.73@copperkite.example,Attended
+v79,Webinar: Async interviews in practice,2026-11-19,femi.74@brightsill.example,Attended
+v80,Webinar: Async interviews in practice,2026-11-19,gwen.75@halcyon-edu.example,No show
+v81,Webinar: Async interviews in practice,2026-11-19,jae.76@juniperbank.example,No show
+v82,Webinar: Async interviews in practice,2026-11-19,lena.77@bellacre.example,No show
+v83,Webinar: Async interviews in practice,2026-11-19,gwen.78@northgrove.example,Attended
+v84,Webinar: Async interviews in practice,2026-11-19,tess.79@juniperbank.example,No show
+v85,Webinar: Async interviews in practice,2026-11-19,yara.80@tidewater-labs.example,No show
+v86,Webinar: Async interviews in practice,2026-11-19,iris.81@marlowe-health.example,Attended
+v87,Webinar: Async interviews in practice,2026-11-19,IRIS.81@MARLOWE-HEALTH.EXAMPLE,Attended
+v88,Webinar: Async interviews in practice,2026-11-19,uma.82@halcyon-edu.example,No show
+v89,Webinar: Async interviews in practice,2026-11-19,nico.83@openfern.example,No show
+v90,Webinar: Async interviews in practice,2026-11-19,nico.84@openfern.example,No show
+v91,Webinar: Async interviews in practice,2026-11-19,sam.85@quartzline.example,No show
+v92,Webinar: Async interviews in practice,2026-11-19,lena.86@fenwick-foods.example,Attended
+v93,Webinar: Async interviews in practice,2026-11-19,hugo.87@fenwick-foods.example,No show
+v94,Webinar: Async interviews in practice,2026-11-19,mara.88@quartzline.example,No show
+v95,Webinar: Async interviews in practice,2026-11-19,omar.89@juniperbank.example,Attended
+v96,Webinar: Async interviews in practice,2026-11-19,ben.90@halcyon-edu.example,No show
+v97,Webinar: Async interviews in practice,2026-11-19,rosa.91@brightsill.example,No show
+v98,Webinar: Async interviews in practice,2026-11-19,jae.92@copperkite.example,Attended
+v99,Webinar: Async interviews in practice,2026-11-19,omar.93@lumenpost.example,No show
+v100,Webinar: Async interviews in practice,2026-11-19,sam.94@northgrove.example,Attended
+v101,Webinar: Async interviews in practice,2026-11-19,dev.95@juniperbank.example,Attended
+v102,Webinar: Async interviews in practice,2026-11-19,ana.96@brightsill.example,Attended
+v103,Webinar: Async interviews in practice,2026-11-19,hugo.97@openfern.example,Attended
+v104,Webinar: Async interviews in practice,2026-11-19,quinn.98@brightsill.example,No show
+v105,Webinar: Async interviews in practice,2026-11-19,jae.99@tidewater-labs.example,No show
+v106,Webinar: Async interviews in practice,2026-11-19,priya.100@halcyon-edu.example,No show
+v107,Webinar: Async interviews in practice,2026-11-19,PRIYA.100@HALCYON-EDU.EXAMPLE,No show
+v108,Webinar: Async interviews in practice,2026-11-19,wren.101@openfern.example,Attended
+v109,Webinar: Async interviews in practice,2026-11-19,iris.102@brightsill.example,No show
+v110,Webinar: Async interviews in practice,2026-11-19,nico.103@fenwick-foods.example,No show
+v111,Webinar: Async interviews in practice,2026-11-19,vik.104@bellacre.example,No show
+v112,Webinar: Async interviews in practice,2026-11-19,sam.105@openfern.example,Attended
+v113,Webinar: Async interviews in practice,2026-11-19,omar.106@openfern.example,Attended
+v114,Webinar: Async interviews in practice,2026-11-19,tess.107@lumenpost.example,No show
+v115,Webinar: Async interviews in practice,2026-11-19,tess.108@brightsill.example,Attended
+v116,Webinar: Async interviews in practice,2026-11-19,zane.109@marlowe-health.example,No show
+v117,Webinar: Async interviews in practice,2026-11-19,esi.110@tidewater-labs.example,Attended
+v118,Webinar: Async interviews in practice,2026-11-19,tess.111@tidewater-labs.example,Attended
+v119,Webinar: Async interviews in practice,2026-11-19,jae.112@marlowe-health.example,No show
+v120,Webinar: Async interviews in practice,2026-11-19,vik.113@brightsill.example,Attended
+v121,Webinar: Async interviews in practice,2026-11-19,vik.114@lumenpost.example,Attended
+v122,Webinar: Async interviews in practice,2026-11-19,kofi.115@copperkite.example,Attended
+v123,Webinar: Async interviews in practice,2026-11-19,wren.116@northgrove.example,No show
+v124,Webinar: Async interviews in practice,2026-11-19,gwen.117@copperkite.example,Attended
+v125,Webinar: Async interviews in practice,2026-11-19,hugo.118@brightsill.example,No show
+v126,Webinar: Async interviews in practice,2026-11-19,priya.119@copperkite.example,Attended
+v127,Webinar: Async interviews in practice,2026-11-19,PRIYA.119@COPPERKITE.EXAMPLE,Attended
+v128,Webinar: Async interviews in practice,2026-11-19,ana.120@lumenpost.example,No show
+v129,Webinar: Async interviews in practice,2026-11-19,quinn.121@openfern.example,Attended
+v130,Webinar: Async interviews in practice,2026-11-19,cleo.122@fenwick-foods.example,No show
+v131,Webinar: Async interviews in practice,2026-11-19,esi.123@bellacre.example,Attended
+v132,Webinar: Async interviews in practice,2026-11-19,hugo.124@halcyon-edu.example,Attended
+v133,Webinar: Async interviews in practice,2026-11-19,esi.125@northgrove.example,No show
+v134,Webinar: Async interviews in practice,2026-11-19,zane.126@northgrove.example,Attended
+v135,Webinar: Async interviews in practice,2026-11-19,yara.127@fenwick-foods.example,No show
+v136,Webinar: Async interviews in practice,2026-11-19,mara.128@bellacre.example,No show
+v137,Webinar: Async interviews in practice,2026-11-19,kofi.129@juniperbank.example,Attended
+v138,Webinar: Async interviews in practice,2026-11-19,tess.130@fenwick-foods.example,No show
+v139,Webinar: Async interviews in practice,2026-11-19,vik.131@openfern.example,Attended
+v140,Webinar: Async interviews in practice,2026-11-19,ben.132@halcyon-edu.example,Attended
+v141,Webinar: Async interviews in practice,2026-11-19,yara.133@quartzline.example,No show
+v142,Webinar: Async interviews in practice,2026-11-19,tess.134@lumenpost.example,Attended
+v143,Webinar: Async interviews in practice,2026-11-19,priya.135@openfern.example,No show
+v144,Webinar: Async interviews in practice,2026-11-19,lena.136@juniperbank.example,No show
+v145,Webinar: Async interviews in practice,2026-11-19,esi.137@marlowe-health.example,Attended
+v146,Webinar: Async interviews in practice,2026-11-19,mara.138@juniperbank.example,No show
+v147,Webinar: Async interviews in practice,2026-11-19,MARA.138@JUNIPERBANK.EXAMPLE,No show
+v148,Webinar: Async interviews in practice,2026-11-19,priya.139@bellacre.example,No show
+v149,Webinar: Async interviews in practice,2026-11-19,femi.140@marlowe-health.example,No show
+v150,Webinar: Async interviews in practice,2026-11-19,omar.141@northgrove.example,No show
+v151,Webinar: Async interviews in practice,2026-11-19,gwen.142@juniperbank.example,No show
+v152,Webinar: Async interviews in practice,2026-11-19,dev.143@lumenpost.example,No show
+v153,Webinar: Async interviews in practice,2026-11-19,lena.144@openfern.example,Attended
+v154,Webinar: Async interviews in practice,2026-11-19,esi.145@northgrove.example,No show
+v155,Webinar: Async interviews in practice,2026-11-19,uma.146@fenwick-foods.example,No show
+v156,Webinar: Async interviews in practice,2026-11-19,quinn.147@lumenpost.example,Attended
+v157,Webinar: Async interviews in practice,2026-11-19,zane.148@juniperbank.example,No show
+v158,Webinar: Async interviews in practice,2026-11-19,zane.149@copperkite.example,No show
+v159,Webinar: Async interviews in practice,2026-11-19,tess.150@openfern.example,Attended
+v160,Webinar: Async interviews in practice,2026-11-19,kofi.151@tidewater-labs.example,No show
+v161,Webinar: Async interviews in practice,2026-11-19,jae.152@copperkite.example,Attended
+v162,Webinar: Async interviews in practice,2026-11-19,kofi.153@openfern.example,Attended
+v163,Webinar: Async interviews in practice,2026-11-19,esi.154@marlowe-health.example,No show
+v164,Webinar: Async interviews in practice,2026-11-19,omar.155@brightsill.example,No show
+v165,Webinar: Async interviews in practice,2026-11-19,quinn.156@bellacre.example,No show
+v166,Webinar: Async interviews in practice,2026-11-19,uma.157@tidewater-labs.example,No show
+v167,Webinar: Async interviews in practice,2026-11-19,UMA.157@TIDEWATER-LABS.EXAMPLE,No show
+v168,Webinar: Async interviews in practice,2026-11-19,tess.158@lumenpost.example,No show
+v169,Webinar: Async interviews in practice,2026-11-19,uma.159@marlowe-health.example,No show
+v170,Webinar: Async interviews in practice,2026-11-19,priya.160@copperkite.example,No show
+v171,Webinar: Async interviews in practice,2026-11-19,hugo.161@tidewater-labs.example,Attended
+v172,Webinar: Async interviews in practice,2026-11-19,iris.162@halcyon-edu.example,No show
+v173,Webinar: Async interviews in practice,2026-11-19,kofi.163@fenwick-foods.example,Attended
+v174,Webinar: Async interviews in practice,2026-11-19,femi.164@bellacre.example,Attended
+v175,Webinar: Async interviews in practice,2026-11-19,rosa.165@copperkite.example,Attended
+v176,Webinar: Async interviews in practice,2026-11-19,ana.166@halcyon-edu.example,No show
+v177,Webinar: Async interviews in practice,2026-11-19,cleo.167@lumenpost.example,Attended
+v178,Webinar: Async interviews in practice,2026-11-19,kofi.168@northgrove.example,No show
+v179,Webinar: Async interviews in practice,2026-11-19,femi.169@quartzline.example,No show
+v180,Webinar: Async interviews in practice,2026-11-19,yara.170@brightsill.example,Attended
+v181,Webinar: Async interviews in practice,2026-11-19,zane.171@halcyon-edu.example,No show
+v182,Webinar: Async interviews in practice,2026-11-19,dev.172@brightsill.example,Attended
+v183,Webinar: Async interviews in practice,2026-11-19,priya.173@juniperbank.example,Attended
+v184,Webinar: Async interviews in practice,2026-11-19,sam.174@quartzline.example,No show
+v185,Webinar: Async interviews in practice,2026-11-19,iris.175@bellacre.example,Attended
+v186,Webinar: Async interviews in practice,2026-11-19,tess.176@tidewater-labs.example,No show
+v187,Webinar: Async interviews in practice,2026-11-19,TESS.176@TIDEWATER-LABS.EXAMPLE,No show
+v188,Webinar: Async interviews in practice,2026-11-19,hugo.177@tidewater-labs.example,No show
+v189,Webinar: Async interviews in practice,2026-11-19,priya.178@northgrove.example,Attended
+v190,Webinar: Async interviews in practice,2026-11-19,zane.179@northgrove.example,No show
+v191,Webinar: Async interviews in practice,2026-11-19,iris.180@quartzline.example,Attended
+v192,Webinar: Async interviews in practice,2026-11-19,tess.181@bellacre.example,No show
+v193,Webinar: Async interviews in practice,2026-11-19,nico.182@bellacre.example,Attended
+v194,Webinar: Async interviews in practice,2026-11-19,zane.183@copperkite.example,No show
+v195,Webinar: Async interviews in practice,2026-11-19,ben.184@bellacre.example,No show
+v196,Webinar: Async interviews in practice,2026-11-19,dev.185@lumenpost.example,No show
+v197,Webinar: Async interviews in practice,2026-11-19,ben.186@quartzline.example,Attended
+v198,Webinar: Async interviews in practice,2026-11-19,rosa.187@quartzline.example,Attended
+v199,Webinar: Async interviews in practice,2026-11-19,vik.188@fenwick-foods.example,Attended
+v200,Webinar: Async interviews in practice,2026-11-19,hugo.189@quartzline.example,No show
+v201,Webinar: Async interviews in practice,2026-11-19,zane.190@copperkite.example,No show
+v202,Webinar: Async interviews in practice,2026-11-19,femi.191@halcyon-edu.example,No show
+v203,Webinar: Async interviews in practice,2026-11-19,uma.192@lumenpost.example,No show
+v204,Webinar: Async interviews in practice,2026-11-19,wren.193@copperkite.example,Attended
+v205,Webinar: Async interviews in practice,2026-11-19,uma.194@halcyon-edu.example,Attended
+v206,Webinar: Async interviews in practice,2026-11-19,dev.195@openfern.example,No show
+v207,Webinar: Async interviews in practice,2026-11-19,DEV.195@OPENFERN.EXAMPLE,No show
+v208,Webinar: Async interviews in practice,2026-11-19,iris.196@bellacre.example,No show
+v209,Webinar: Async interviews in practice,2026-11-19,jae.197@tidewater-labs.example,No show
+v210,Webinar: Async interviews in practice,2026-11-19,ben.198@quartzline.example,No show
+v211,Webinar: Async interviews in practice,2026-11-19,zane.199@juniperbank.example,Attended
+v212,Webinar: Async interviews in practice,2026-11-19,yara.200@juniperbank.example,No show
+v213,Webinar: Async interviews in practice,2026-11-19,uma.201@bellacre.example,Attended
+v214,Webinar: Async interviews in practice,2026-11-19,ana.202@northgrove.example,Attended
+v215,Webinar: Async interviews in practice,2026-11-19,omar.203@marlowe-health.example,No show
+v216,Webinar: Async interviews in practice,2026-11-19,hugo.204@juniperbank.example,No show
+v217,Webinar: Async interviews in practice,2026-11-19,vik.205@copperkite.example,Attended
+v218,Webinar: Async interviews in practice,2026-11-19,quinn.206@northgrove.example,Attended
+v219,Webinar: Async interviews in practice,2026-11-19,hugo.207@tidewater-labs.example,No show
+v220,Webinar: Async interviews in practice,2026-11-19,ben.208@copperkite.example,No show
+v221,Webinar: Async interviews in practice,2026-11-19,nico.209@halcyon-edu.example,Attended
+v222,Webinar: Async interviews in practice,2026-11-19,uma.210@juniperbank.example,No show
+v223,Webinar: Async interviews in practice,2026-11-19,hugo.211@bellacre.example,No show
+v224,Webinar: Async interviews in practice,2026-11-19,hugo.212@fenwick-foods.example,No show
+v225,Webinar: Async interviews in practice,2026-11-19,nico.213@brightsill.example,No show
+v226,Research leaders roundtable,2026-12-08,nico.0@northgrove.example,Attended
+v227,Research leaders roundtable,2026-12-08,nico.1@brightsill.example,Attended
+v228,Research leaders roundtable,2026-12-08,jae.2@northgrove.example,No show
+v229,Research leaders roundtable,2026-12-08,yara.3@tidewater-labs.example,Attended
+v230,Research leaders roundtable,2026-12-08,priya.4@brightsill.example,Attended
+v231,Research leaders roundtable,2026-12-08,vik.5@juniperbank.example,Attended
+v232,Research leaders roundtable,2026-12-08,VIK.5@JUNIPERBANK.EXAMPLE,Attended
+v233,Research leaders roundtable,2026-12-08,quinn.6@juniperbank.example,No show
+v234,Research leaders roundtable,2026-12-08,ben.7@quartzline.example,No show
+v235,Research leaders roundtable,2026-12-08,jae.8@marlowe-health.example,Attended
+v236,Research leaders roundtable,2026-12-08,ana.9@juniperbank.example,Attended
+v237,Research leaders roundtable,2026-12-08,rosa.10@quartzline.example,Attended
+v238,Research leaders roundtable,2026-12-08,jae.11@lumenpost.example,Attended
+v239,Research leaders roundtable,2026-12-08,gwen.12@lumenpost.example,No show
+v240,Research leaders roundtable,2026-12-08,esi.13@fenwick-foods.example,Attended
+v241,Research leaders roundtable,2026-12-08,nico.14@tidewater-labs.example,Attended
+v242,Research leaders roundtable,2026-12-08,dev.15@northgrove.example,Attended
+v243,Research leaders roundtable,2026-12-08,jae.16@copperkite.example,No show
+v244,Research leaders roundtable,2026-12-08,esi.17@openfern.example,Attended
+v245,Research leaders roundtable,2026-12-08,uma.18@northgrove.example,Attended
+v246,Research leaders roundtable,2026-12-08,quinn.19@halcyon-edu.example,Attended
+v247,Research leaders roundtable,2026-12-08,vik.20@brightsill.example,Attended
+v248,Research leaders roundtable,2026-12-08,yara.21@juniperbank.example,Attended
+v249,Research leaders roundtable,2026-12-08,cleo.22@halcyon-edu.example,Attended
+v250,Research leaders roundtable,2026-12-08,rosa.23@juniperbank.example,No show
